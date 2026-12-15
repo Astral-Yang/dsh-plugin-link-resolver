@@ -77,13 +77,9 @@ jobs:
           TAG=latest
           echo "version=$VERSION dist-tag=$TAG"
 
-          if npm view "dsh-plugin-link-resolver@$VERSION" version >/dev/null 2>&1; then
-            echo "::notice::dsh-plugin-link-resolver@$VERSION 已存在于 npm，跳过发布"
-            exit 0
-          fi
-
           if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
             npm publish --tag "$TAG" --access public --dry-run
           else
             npm publish --tag "$TAG" --access public --provenance
+            npm view "dsh-plugin-link-resolver@$VERSION" version
           fi
