@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.6 — 2026-12-15
+
+### 修复
+
+- 发布工作流：升级 GitHub Actions 到 Node 24 运行时，并为官方 `@deepseek-ai/*` 依赖增加 pnpm 供应链发布年龄例外，避免 `0.3.0-rc.2` 在发布安装时被误判为过新而失败。
+
+### 测试
+
+- 本地 `pnpm install --frozen-lockfile --config.minimumReleaseAgeExclude='@deepseek-ai/*'` 通过；`typecheck`、`build`、66/66 单测通过。
+
 ## 1.0.5 — 2026-12-15
 
 ### 兼容性
