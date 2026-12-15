@@ -1,15 +1,5 @@
 # Changelog
 
-## 1.0.7 — 2026-12-15
-
-### 修复
-
-- 发布工作流移除不可靠的 `npm view` 预检查，改为发布后强制校验 `dsh-plugin-link-resolver@$VERSION` 是否可见；同时保留 Node 24 动作版本与官方 `@deepseek-ai/*` 的供应链年龄例外。
-
-### 测试
-
-- 本地 `pnpm install --frozen-lockfile --config.minimumReleaseAgeExclude='@deepseek-ai/*'`、`typecheck`、`build`、66/66 单测通过。
-
 ## 1.0.6 — 2026-12-15
 
 ### 修复
