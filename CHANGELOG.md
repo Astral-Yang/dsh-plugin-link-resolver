@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.5 — 2026-12-15
+
+### 兼容性
+
+- 兼容 DSH 0.3.x：`engines.dsh` 放宽为 `>=0.2.2-rc.1 <0.4.0-0`，`@deepseek-ai/dsh-tools` peer 范围同步放宽；开发依赖升级到 `@deepseek-ai/dsh@0.3.0-rc.2` 同版本的 `dsh-tools` / `dsh-llm`、`cordis@4.2.0`、`schemastery@3.20.0`，并用 0.3.0 类型重新构建 `lib/`。
+
+### 测试
+
+- `npm run typecheck`、`npm run build` 通过；单测 66/66 通过。
+
 ## 1.0.4
 
 ### 新增
